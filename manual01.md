@@ -46,3 +46,7 @@ Gitリポジトリの新規作成。<br>
 `git pull`で取り込むことも可。
 
 ![03](https://github.com/ns-i-kitamura-s/memo/blob/master/etc/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%83%E3%83%88%202022-01-24%20185617.png)
+
+`git add`、`git commit`で変更内容をコミット。
+
+![04](https://github.com/ns-i-kitamura-s/memo/blob/master/etc/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%83%E3%83%88%202022-01-24%20191304.png)
