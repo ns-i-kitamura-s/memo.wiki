@@ -41,4 +41,4 @@ Gitリポジトリの新規作成。<br>
 
 `git fetch`、`git merge`を行い、リモートリポジトリのファイルを取り込み。
 
-![02](https://github.com/ns-i-kitamura-s/memo/blob/master/etc/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%83%E3%83%88%202022-01-24%20175913.png)
+![02](https://github.com/ns-i-kitamura-s/memo/blob/master/etc/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%83%E3%83%88%202022-01-24%20180419.png)
