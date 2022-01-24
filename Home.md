@@ -1,1 +1,1 @@
-[Manual](https://github.com/ns-i-kitamura-s/memo/wiki/-GitManual)
+[Manual](https://github.com/ns-i-kitamura-s/memo/wiki/manual01)
