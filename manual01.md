@@ -58,3 +58,14 @@ Gitリポジトリの新規作成。<br>
 `git push`でコミット内容をリモートリポジトリに反映。
 
 ![05](https://github.com/ns-i-kitamura-s/memo/blob/master/etc/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%83%E3%83%88%202022-01-24%20192038.png)
+
+---
+
+## git checkout
+
+`git checkout -b {作成するブランチ名} {リモートリポジトリ}/{作成元のブランチ名}`でブランチを作成。
+
+
+![](https://github.com/ns-i-kitamura-s/memo/blob/master/etc/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%83%E3%83%88%202022-02-10%20104515.png)
+
+![](https://github.com/ns-i-kitamura-s/memo/blob/master/etc/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%83%E3%83%88%202022-02-10%20104721.png)
