@@ -63,8 +63,12 @@ Gitリポジトリの新規作成。<br>
 
 ## git checkout
 
-`git checkout -b {作成するブランチ名} {リモートリポジトリ}/{作成元のブランチ名}`でブランチを作成。
+`git checkout -b {作成するブランチ名} {リモートリポジトリ}/{作成元のブランチ名}`でブランチを作成。<br>
+`git checkout {ブランチ名}`でブランチ移動。
 
+`git branch -a`でブランチ一覧を確認。
+
+`git push -u {リモートリポジトリ} {ブランチ名}でブランチをリモートに登録。
 
 ![](https://github.com/ns-i-kitamura-s/memo/blob/master/etc/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%83%E3%83%88%202022-02-10%20104515.png)
 
